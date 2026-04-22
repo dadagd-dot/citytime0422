@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000; /* Black background to make poster pop */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Cutive Mono', monospace;
+    color: #111;
+    overflow: hidden;
+}
+
+.poster-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.poster {
+    background-color: #ff3b14; /* Vibrant orange-red matching the reference image */
+    width: 100%;
+    height: 100%;
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Header Labels */
+.top-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* City Canvas Wrapper */
+.city-canvas-wrapper {
+    width: 100%;
+    height: clamp(12rem, 30vw, 30rem); /* Reserve space similar to the old font-size */
+    margin: 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#city-canvas {
+    position: absolute;
+    top: -100%;
+    bottom: -100%;
+    left: -100%;
+    right: -100%;
+    width: 300%;
+    height: 300%;
+    display: block;
+    pointer-events: none;
+}
+
+/* Middle Content */
+.middle-content {
+    text-align: center;
+    max-width: 85%;
+    margin: 0 auto;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.separator {
+    margin: 15px 0;
+    font-size: 1.5rem;
+}
+
+/* Bottom Section */
+.bottom-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.side-label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+/* Huge Time Display */
+.time-display {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(4rem, 11vw, 8rem);
+    line-height: 0.8;
+    letter-spacing: -2px;
+    transform: scaleY(1.3);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.time-display sup {
+    font-size: 0.35em;
+    vertical-align: top;
+    margin-top: 0.1em;
+    letter-spacing: 0;
+}
+
+/* Transitions */
+#city-name, #city-desc, #weather-info, #time-display {
+    transition: opacity 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .poster {
+        aspect-ratio: auto;
+        min-height: 85vh;
+        padding: 25px;
+    }
+    .middle-content {
+        max-width: 100%;
+        font-size: 0.75rem;
+    }
+    .city-name {
+        transform: scaleY(1.2);
+    }
+    .time-display {
+        transform: scaleY(1.1);
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutalist World Clock</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Bebas Neue for main bold text, Cutive Mono for typewriter-like description -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cutive+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="poster-container">
+        <div class="poster">
+            <header class="top-labels">
+                <span>INDEX</span>
+                <span>COLLECTION</span>
+                <span>EXHIBITIONS</span>
+                <span>SERVICE</span>
+            </header>
+            
+            <div class="city-canvas-wrapper">
+                <canvas id="city-canvas"></canvas>
+            </div>
+            
+            <div class="middle-content">
+                <p id="city-desc" class="description">
+                    THE CAPITAL OF SOUTH KOREA, A MASSIVE METROPOLIS WHERE MODERN SKYSCRAPERS, HIGH-TECH SUBWAYS AND POP CULTURE MEET BUDDHIST TEMPLES, PALACES AND STREET MARKETS.
+                </p>
+                <div class="separator">•</div>
+                <p id="weather-info" class="weather">CURRENT WEATHER: CLEAR SKY, 18°C</p>
+            </div>
+            
+            <div class="bottom-section">
+                <div class="side-label left-label">
+                    <span id="date-info">DATE</span>
+                    <span id="year-info">2026</span>
+                </div>
+                
+                <div class="time-display" id="time-display">&lsquo;00-&rsquo;00<sup>&reg;</sup></div>
+                
+                <div class="side-label right-label">
+                    <span>STATUS</span>
+                    <span>ACTIVE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
